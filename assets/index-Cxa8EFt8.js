@@ -11699,7 +11699,7 @@ var import_jsx_runtime = (/* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#region src/App.jsx
 var { Suspense, lazy } = await importShared("react");
 var RemoteHeader = lazy(() => __federation_method_getRemote("remote2", "./Header").then((module) => __federation_method_wrapDefault(module, true)));
-var RemotePage1 = lazy(() => __federation_method_getRemote("remote1", "./Page1").then((module) => __federation_method_wrapDefault(module, true)));
+var RemotePage1 = lazy(() => __federation_method_getRemote("remote1", "./App").then((module) => __federation_method_wrapDefault(module, true)));
 var RemotePage2 = lazy(() => __federation_method_getRemote("remote2", "./Page2").then((module) => __federation_method_wrapDefault(module, true)));
 function App() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrowserRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
